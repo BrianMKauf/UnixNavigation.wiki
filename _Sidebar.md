@@ -1,7 +1,8 @@
 ## Unix Navigation
 
-#### Commands
- * [[Search]]
+Commands
+======================
+* [[Search]]
 
 ### [[commands]]
 ### [[vi]]
