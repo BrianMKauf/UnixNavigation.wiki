@@ -2,6 +2,7 @@
 
 Commands
 ======================
+* [[Application Status]]
 * [[Search]]
 
 ### [[commands]]
