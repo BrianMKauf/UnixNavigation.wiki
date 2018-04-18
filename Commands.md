@@ -9,6 +9,9 @@
 **`jps -l | sort -k2`**
 * lists java processes with names, sorting alphabetically by the second column of data(app name)
 
+**`jps -m`**
+* outputs the arguments passed to the main method
+
 ## Check current processes
 
 **`ps -o etime= -p "$$" `**
