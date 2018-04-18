@@ -1,5 +1,5 @@
 
-## Check current processes
+## Java Virtual Machine Process Status Tool
 
 ###### jps [ options ] [ hostid ]
 
@@ -8,6 +8,8 @@
 
 **`jps -l | sort -k2`**
 * lists java processes with names, sorting alphabetically by the second column of data(app name)
+
+## Check current processes
 
 **`ps -o etime= -p "$$" `**
 * displays the time the process with PID "$$" has been running
