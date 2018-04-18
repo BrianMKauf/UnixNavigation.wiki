@@ -1,3 +1,3 @@
 ## Unix Navigation
 ### [[Commands]]
-### [[VI]]
+### [[vi]]
