@@ -62,7 +62,7 @@
 `more +/"word" file.log`
 * displays the contents of file, beginning at the first line containing the string "word"
 
-**To exit a file reading mode, type `q`**
+* **To exit a file reading mode, type `q`**
 
 ##### Less
 
