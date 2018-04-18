@@ -12,7 +12,7 @@
 **`jps -m`**
 * outputs the arguments passed to the main method
 
-**`jps -v` **
+**`jps -v`**
 * outputs the arguments passed to the JVM through the flags file
 
 ## Check current processes
