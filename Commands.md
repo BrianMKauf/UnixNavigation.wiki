@@ -1,25 +1,25 @@
 
-### Check current processes
+## Check current processes
 
-#### `jps [ options ] [ hostid ]`
+###### jps [ options ] [ hostid ]
 
 
-  `jps -l`
-  * lists java processes with names
+**`jps -l`**
+* lists java processes with names
 
-  `jps -l | sort -k2`
-  * lists java processes with names, sorting alphabetically by the second column of data(app name)
+**`jps -l | sort -k2`**
+* lists java processes with names, sorting alphabetically by the second column of data(app name)
 
-`ps -o etime= -p "$$" `
+**`ps -o etime= -p "$$" `**
 * displays the time the process with PID "$$" has been running
 
-`lsof -i :xxxx`
+**`lsof -i :xxxx`**
 * displays who is using Port xxxx
 
-`lsof | awk 'NR==1'`
+**`lsof | awk 'NR==1'`**
 * displayes what each column means on lsof
 
-### Search
+## Search
 
 ##### Grep
 (Globally Search a Regular Expression and Print)
@@ -32,7 +32,6 @@ Search files for the occurrence of a string of characters that matches a specifi
 `grep -A 10 -B 10 "URI" file.log`
 * searches file.log for the string "URI" and prints that line as well as 10 lines above and below that line
 
-==========================================================================================================================
 ##### Tail
 Outputs the last part of a file.
 
@@ -50,7 +49,7 @@ Outputs the last part of a file.
 * Selectively monitor a log file in realtime
 * tail monitors the log file, it then pipes the final ten lines and any new lines added to the grep utility, grep reads the output from tail and only displays the lines which contain the keyword
 
-==========================================================================================================================
+
 ##### More
 A filter for paging through text one screen at a time. It does not provide as many options or enhancements as less.
 
@@ -62,10 +61,10 @@ A filter for paging through text one screen at a time. It does not provide as ma
 
 **To exit a file reading mode, type `q`**
 
-==========================================================================================================================
+
 ##### Less
 
-==========================================================================================================================
+
 ##### VI  
 
 `vi file.log`
