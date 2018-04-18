@@ -20,14 +20,14 @@
 `vi fileThatDoesNotExist.extension`
 * creates a file, to save exit with `:wq!`
 
+`hjkl`
+* moves the cursor left, down, up, or right, respectively
+
 ### Insert Mode
 ###### The letters you type form words and sentences
 
 `i`
 * enters insert mode
-
-`hjkl`
-* moves the cursor left, down, up, or right, respectively
 
 
 ###### These notes were developed using ["How to Use the vi Editor"](https://www.washington.edu/computing/unix/vi.html) from the University of Washington Website.
