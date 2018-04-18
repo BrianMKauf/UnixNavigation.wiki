@@ -12,6 +12,9 @@
 **`jps -m`**
 * outputs the arguments passed to the main method
 
+**`jps -v` **
+* outputs the arguments passed to the JVM through the flags file
+
 ## Check current processes
 
 **`ps -o etime= -p "$$" `**
