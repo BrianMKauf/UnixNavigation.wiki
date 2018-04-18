@@ -9,16 +9,26 @@
 * opens a new file naming it "newFileName"
 
 ### Command Mode
-###### The letters of the keyboard perform editing functions
+###### The letters of the keyboard perform editing functions, such as moving the cursor, deleting text, etc. Note, vi starts in command mode.
+
+`<Esc>`
+* pressing the <Esc> key enters command mode
+
 `:$`
 * goes to the bottom of the file
 
 `vi fileThatDoesNotExist.extension`
 * creates a file, to save exit with `:wq!`
 
-### Edit Mode
+### Insert Mode
+###### The letters you type form words and sentences
+
+`i`
+* enters insert mode
+
+`hjkl`
+* moves the cursor left, down, up, or right, respectively
 
 
-
-These notes were developed using ["How to Use the vi Editor"](https://www.washington.edu/computing/unix/vi.html) from the University of Washington Website.
+###### These notes were developed using ["How to Use the vi Editor"](https://www.washington.edu/computing/unix/vi.html) from the University of Washington Website.
 
