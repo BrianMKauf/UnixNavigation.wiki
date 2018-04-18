@@ -1,5 +1,3 @@
-## Search
-
 ##### grep
 
 ###### (Globally Search a Regular Expression and Print)
