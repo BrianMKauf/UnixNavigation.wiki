@@ -52,9 +52,9 @@
 * tail monitors the log file, it then pipes the final ten lines and any new lines added to the grep utility, grep reads the output from tail and only displays the lines which contain the keyword
 
 
-##### More
+##### more
 
-####### A filter for paging through text one screen at a time. It does not provide as many options or enhancements as less.
+###### A filter for paging through text one screen at a time. It does not provide as many options or enhancements as less.
 
 `more +3 file.log`
 * displays the contents of file.log, beginning at line 3
@@ -64,5 +64,5 @@
 
 * **To exit a file reading mode, type `q`**
 
-##### Less
+##### less
 
