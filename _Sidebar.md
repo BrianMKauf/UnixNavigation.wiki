@@ -3,6 +3,5 @@
 Commands
 ======================
 * [[Application Status]]
-* [[Search]]
-
-### [[vi]]
+* [[Search Files]]
+* [[vi]]
