@@ -3,7 +3,6 @@
 
 ###### jps [ options ] [ hostid ]
 
-
 **`jps -l`**
 * lists java processes with names
 
@@ -21,10 +20,9 @@
 
 ## Search
 
-##### Grep
-(Globally Search a Regular Expression and Print)
+##### grep
 
-Search files for the occurrence of a string of characters that matches a specified pattern.
+###### (Globally Search a Regular Expression and Print)
 
 `grep "ND" file.log`
  * searches file.log for the string "ND" and prints that line to the console
@@ -32,9 +30,13 @@ Search files for the occurrence of a string of characters that matches a specifi
 `grep -A 10 -B 10 "URI" file.log`
 * searches file.log for the string "URI" and prints that line as well as 10 lines above and below that line
 
-##### Tail
-Outputs the last part of a file.
+##### zgrep
 
+`zgrep "patternToSearchFor" fileName.gz`
+
+##### Tail
+
+###### Outputs the last part of a file.
 
 `tail file.log.log`
 * outputs the last 10 lines of file.log
@@ -51,7 +53,8 @@ Outputs the last part of a file.
 
 
 ##### More
-A filter for paging through text one screen at a time. It does not provide as many options or enhancements as less.
+
+####### A filter for paging through text one screen at a time. It does not provide as many options or enhancements as less.
 
 `more +3 file.log`
 * displays the contents of file.log, beginning at line 3
@@ -61,20 +64,5 @@ A filter for paging through text one screen at a time. It does not provide as ma
 
 **To exit a file reading mode, type `q`**
 
-
 ##### Less
-
-
-##### VI  
-
-`vi file.log`
-* opens vi editor for file.log
-
-`:$`
-* goes to the bottom of the file
-
-`vi fileThatDoesNotExist.extension`
-* creates a file, to save exit with `:wq!`
-
-
 
