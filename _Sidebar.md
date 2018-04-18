@@ -5,5 +5,4 @@ Commands
 * [[Application Status]]
 * [[Search]]
 
-### [[commands]]
 ### [[vi]]
