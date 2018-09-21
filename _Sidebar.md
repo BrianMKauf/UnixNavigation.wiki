@@ -5,3 +5,4 @@ Commands
 * [[Application Status]]
 * [[Search Files]]
 * [[vi]]
+* [[ls]]
